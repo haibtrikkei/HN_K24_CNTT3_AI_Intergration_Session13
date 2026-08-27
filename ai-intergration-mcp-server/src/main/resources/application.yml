@@ -1,0 +1,22 @@
+spring:
+    application:
+        name: ai-intergration-mcp-server
+    ai:
+        mcp:
+            server:
+                name: mcp-server-cntt3
+                enabled: true
+                stdio: true
+                type: sync
+                version: 1.0.0
+
+                capabilities:
+                    tool: true
+                    resource: true
+                    prompt: false
+                    completion: false
+    datasource:
+        driver-class-name: com.mysql.cj.jdbc.Driver
+        url: jdbc:mysql://localhost:3306/db_ai_mcp_cntt3
+        username: root
+        password: 1234$

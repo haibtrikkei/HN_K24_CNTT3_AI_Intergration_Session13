@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "student-exam-mark": {
+      "command": "java",
+      "args": [
+        "-jar",
+        "D:\\RIKKEI\\LOP HOC\\K24_PTIT\\CNTT3\\Sem IV\\2. AI Intergration In Action\\Session 12\\ai-intergration-mcp-server\\build\\libs\\ai-intergration-mcp-server-0.0.1-SNAPSHOT.jar"
+      ],
+      "disabled": false
+    }
+  }
+}
